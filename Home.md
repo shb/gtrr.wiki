@@ -1,6 +1,6 @@
 Welcome to the gtrr wiki!
 
-### Test batch steps
+### Test execution
 A test batch can be a directory of scripts or an object. Test scenarios in one batch might be executed in parallel where this is supported. If supported this should be an opt-in feature.
 
 #### Before all
@@ -9,7 +9,7 @@ A test batch can be a directory of scripts or an object. Test scenarios in one b
 #### After each
 #### After all
 
-### Test batch operations
+### Test description
 
 #### Describe (batch)
 Give a description of the test batch
