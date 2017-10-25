@@ -1,3 +1,12 @@
+Objectives
+----------
+
+If done well, different testing styles and tools can be combined in one go. Differentiation can be both on a per-phase basis, and on a per-test basis.
+
+
+Test process phases
+-------------------
+
 Test process can be generalized thus:
 
 ### Definition
